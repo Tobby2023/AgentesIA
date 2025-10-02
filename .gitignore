@@ -1,0 +1,25 @@
+# Virtualenv
+venv/
+ENV/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDEs
+.vscode/
+.idea/
+
+# Dados / outputs (não commitar os datasets grandes!)
+data/
+*.xlsx
+#*.csv
+
+# Logs
+*.log
+
+# Mac
+.DS_Store
